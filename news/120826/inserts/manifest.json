@@ -1,0 +1,147 @@
+{
+ "inserts": {
+  "hero": {
+   "file": "kind_120826_ins_hero.jpg",
+   "source": "Pexels",
+   "title": "Front view of Gwanghwamun Gate, the historic entrance to Gyeongbokgung Palace in Seoul, South Korea.",
+   "author": "MH Jeong",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/gwanghwamun-gate-at-gyeongbokgung-palace-in-seoul-41293815/"
+  },
+  "side02": {
+   "file": "kind_120826_ins_side02.jpg",
+   "source": "Pexels",
+   "title": "Explore traditional Hanok village architecture under a bright blue sky in Seoul, South Korea.",
+   "author": "Co Hai",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/traditional-hanok-village-in-seoul-south-korea-34416821/"
+  },
+  "side03": {
+   "file": "kind_120826_ins_side03.jpg",
+   "source": "Pexels",
+   "title": "Illuminated Gwanghwamun Gate with dazzling light trails during nighttime in Seoul, South Korea.",
+   "author": "성두 홍",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/temple-behind-the-tall-wall-15118531/"
+  },
+  "news06": {
+   "file": "kind_120826_ins_news06.jpg",
+   "source": "Pexels",
+   "title": "A detailed view of various coins in a vintage textured metal bowl, showcasing texture and currency.",
+   "author": "Tolga deniz Aran",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/close-up-of-coins-in-a-textured-metal-bowl-35431750/"
+  },
+  "news07": {
+   "file": "kind_120826_ins_news07.jpg",
+   "source": "Pexels",
+   "title": "Close-up of exam papers and a pencil on a classroom desk, ready for a test.",
+   "author": "Andy Barbour",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/test-paper-and-pencil-on-a-desk-6683393/"
+  },
+  "news08": {
+   "file": "kind_120826_ins_news08.jpg",
+   "source": "Pexels",
+   "title": "Close-up of hands holding a smartphone outdoors during the day.",
+   "author": "JÉSHOOTS",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/device-electronics-hands-mobile-phone-242427/"
+  },
+  "factcheck": {
+   "file": "kind_120826_ins_factcheck.jpg",
+   "source": "Pexels",
+   "title": "Man reading newspaper outdoors on a park bench during a peaceful afternoon break.",
+   "author": "Pixabay",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/man-reading-newspaper-sitting-on-stair-wall-261841/"
+  },
+  "tradition": {
+   "file": "kind_120826_ins_tradition.jpg",
+   "source": "Pexels",
+   "title": "Women in traditional Korean hanbok stand by a historical palace in Seoul, showcasing cultural heritage.",
+   "author": "Fernando B M",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/traditional-hanbok-attire-at-historic-korean-palace-34259246/"
+  },
+  "world1": {
+   "file": "kind_120826_ins_world1.jpg",
+   "source": "flickr",
+   "title": "Malaysia Airlines Boeing 777-2H6ER; 9M-MRO@ZRH;22.12.2006/442df",
+   "author": "Aero Icarus",
+   "license": "BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/46423105@N03/4279207368"
+  },
+  "news04": {
+   "file": "kind_120826_ins_news04.jpg",
+   "source": "Pexels",
+   "title": "Close-up of an automated machine processing metal parts in an industrial setting.",
+   "author": "Cọ Sơn Thanh Bình",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/machine-producing-metal-parts-in-factory-17937673/"
+  },
+  "news09": {
+   "file": "kind_120826_ins_news09.jpg",
+   "source": "Pexels",
+   "title": "Various colored liquids in laboratory beakers highlighting scientific research.",
+   "author": "Kindel Media",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/colorful-liquids-in-laboratory-glasswares-8325716/"
+  },
+  "news10": {
+   "file": "kind_120826_ins_news10.jpg",
+   "source": "Pexels",
+   "title": "Iconic Broken Chair sculpture near UN building in Geneva.",
+   "author": "Toba Oduwaiye",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/broken-chair-and-united-nations-in-geneva-36700765/"
+  },
+  "world6": {
+   "file": "kind_120826_ins_world6.jpg",
+   "source": "Pexels",
+   "title": "A group of diverse runners participating in a lively marathon event under the sun.",
+   "author": "RUN 4 FFWPU",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/female-and-male-runners-on-a-marathon-2402777/"
+  },
+  "news05": {
+   "file": "kind_120826_ins_news05.jpg",
+   "source": "Pexels Video (frame)",
+   "author": "PUWOOK Kwak",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/aerial-view-of-serene-mountain-lake-at-sunset-38429897/"
+  }
+ },
+ "videos": {
+  "news05": {
+   "file": "kind_120826_pf_news05.mp4",
+   "source": "Pexels Video",
+   "author": "PUWOOK Kwak",
+   "page": "https://www.pexels.com/video/aerial-view-of-serene-mountain-lake-at-sunset-38429897/"
+  },
+  "news06": {
+   "file": "kind_120826_pf_news06.mp4",
+   "source": "Pexels Video",
+   "author": "FREE VIDEO HAPPY",
+   "page": "https://www.pexels.com/video/traditional-korean-pathway-leading-to-temple-gate-40156126/"
+  },
+  "news07": {
+   "file": "kind_120826_pf_news07.mp4",
+   "source": "Pexels Video",
+   "author": "Beautiful Life",
+   "page": "https://www.pexels.com/video/modern-educational-building-in-south-korea-29117582/"
+  },
+  "tradition": {
+   "file": "kind_120826_pf_tradition.mp4",
+   "source": "Pexels Video",
+   "author": "FREE VIDEO HAPPY",
+   "page": "https://www.pexels.com/video/tourists-exploring-gyeongbokgung-palace-40398768/"
+  },
+  "world6": {
+   "file": "kind_120826_pf_world6.mp4",
+   "source": "Pexels Video",
+   "author": "Guillermo Vargas",
+   "page": "https://www.pexels.com/video/vibrant-street-marathon-with-diverse-runners-30359003/"
+  }
+ }
+}
