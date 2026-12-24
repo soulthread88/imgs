@@ -1,4 +1,4 @@
-Soulmaru System
+Soulmaru2 System
 Company
 Products
 Projects
